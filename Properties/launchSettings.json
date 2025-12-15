@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Ado.NET Demo": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
